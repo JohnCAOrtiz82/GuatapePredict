@@ -1,0 +1,7 @@
+Categoría,ID categoría,Tarifa ref. COP,Unidad de cobro,Registros,En turno,Suspendidos
+LANCHA TAXI,CAT-01,30000,Por confirmar,55,34,21
+DEPORTIVA,CAT-02,250000,Por confirmar,39,28,11
+PLANCHÓN,CAT-03,30000,Por confirmar,42,32,10
+CARGUERO,CAT-04,200000,Por confirmar,20,7,13
+BARCO,CAT-05,30000,Por confirmar,10,5,5
+YATE,CAT-06,400000,Por confirmar,6,6,0

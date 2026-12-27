@@ -1,0 +1,40 @@
+{
+    "proyecto": "GuatapePredict",
+    "version": "20261227_091400",
+    "modelo_seleccionado": "Random Forest",
+    "variable_objetivo": "pasajeros",
+    "variables_predictoras": [
+        "mes",
+        "dia_semana",
+        "fin_de_semana",
+        "es_festivo",
+        "rezago_1",
+        "rezago_7",
+        "rezago_14",
+        "promedio_7",
+        "promedio_30"
+    ],
+    "numero_caracteristicas": 9,
+    "origen_datos": "Sintéticos",
+    "frecuencia": "Diaria",
+    "entrenamiento": "2022-2023",
+    "validacion": "2024",
+    "prueba": "2025",
+    "escenario": "2026",
+    "tipo_evaluacion": "Predicción diaria a un paso",
+    "criterio_seleccion": "Menor MAE",
+    "versiones_librerias": {
+        "scikit-learn": "1.6.1",
+        "tensorflow": "2.22.0",
+        "pandas": "2.2.3",
+        "numpy": "2.4.6",
+        "joblib": "1.6.0"
+    },
+    "archivos": {
+        "ridge": "ridge.joblib",
+        "random_forest": "random_forest.joblib",
+        "mlp": "mlp.keras",
+        "escaladores_mlp": "escaladores_mlp.joblib"
+    },
+    "fecha_corte_historico": "2025-12-31"
+}
